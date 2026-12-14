@@ -1,0 +1,90 @@
+# Sample Viral Clips Dataset for RAG Comparison
+# Each block represents a high-performing short-form clip pattern for Instagram Reels & YouTube Shorts.
+
+Category: Strong Opening Hook
+Topic: Attention & First Impressions
+Transcript Example: "Most people ruin their twenties because they listen to advice from people who never took a single risk in their life."
+Why It Works: Immediately challenges a common assumption in the first 3 seconds, triggering curiosity and debate in the comments.
+Suggested Hook Pattern: "STOP TAKING ADVICE FROM THE WRONG PEOPLE!"
+Typical Viral Score: 92
+
+---
+
+Category: Motivational Statement
+Topic: Success and Consistency
+Transcript Example: "Your biggest competition is not other people. It is the person you were yesterday. Success doesn't come from one big day of motivation, it comes from what you repeat when nobody is watching."
+Why It Works: Clear, punchy, relatable self-improvement message that viewers love saving and sharing on stories.
+Suggested Hook Pattern: "STOP COMPETING WITH OTHERS!"
+Typical Viral Score: 91
+
+---
+
+Category: Emotional Conversation
+Topic: Family & Sacrifice
+Transcript Example: "I didn't realize how hard my parents worked until I had to pay my own rent and saw how quiet the house felt when nobody was there to help."
+Why It Works: Deeply relatable emotional vulnerability that builds instant empathy and high watch-time completion.
+Suggested Hook Pattern: "THIS HIT ME HARDER THAN EXPECTED..."
+Typical Viral Score: 90
+
+---
+
+Category: Controversial Opinion
+Topic: Hustle Culture vs Rest
+Transcript Example: "Working 16 hours a day isn't a badge of honor. Half the time people stay busy just to avoid admitting they have no real direction."
+Why It Works: Goes against popular hustle-culture cliches, sparking strong agreement and disagreement in comments.
+Suggested Hook Pattern: "UNPOPULAR OPINION ON HARD WORK"
+Typical Viral Score: 89
+
+---
+
+Category: Funny Moment
+Topic: Everyday Awkwardness
+Transcript Example: "I told the waiter 'you too' when he said enjoy your meal, and honestly I just sat there thinking I have to move to another city now."
+Why It Works: Short, unexpected comedic timing about a universally embarrassing human moment.
+Suggested Hook Pattern: "WE HAVE ALL DONE THIS AT LEAST ONCE"
+Typical Viral Score: 87
+
+---
+
+Category: Interesting Fact & Storytelling
+Topic: Psychology & Focus
+Transcript Example: "There was a study where people preferred giving themselves a mild electric shock rather than sitting alone with their own thoughts for 15 minutes."
+Why It Works: Surprising scientific fact told like a micro-story that makes viewers stop scrolling and share with friends.
+Suggested Hook Pattern: "PEOPLE WOULD RATHER DO THIS THAN SIT IN SILENCE"
+Typical Viral Score: 88
+
+---
+
+Category: Strong Opening Hook
+Topic: Career & Money Mistakes
+Transcript Example: "If you make more money every year and still feel broke, it's not an income problem. It's a lifestyle trap nobody warned you about."
+Why It Works: Speaks directly to a painful personal finance problem with a crisp contrast in the opening line.
+Suggested Hook Pattern: "WHY MORE MONEY STILL FEELS BROKE"
+Typical Viral Score: 90
+
+---
+
+Category: Motivational Statement
+Topic: Fear of Failure
+Transcript Example: "You're not afraid of failing. You're afraid of people watching you try and seeing that you actually cared."
+Why It Works: Sharp psychological insight wrapped in a memorable one-liner that feels personal and quotable.
+Suggested Hook Pattern: "THE REAL REASON YOU ARE NOT STARTING"
+Typical Viral Score: 93
+
+---
+
+Category: Emotional Conversation
+Topic: Friendship & Growing Up
+Transcript Example: "Nobody tells you that growing up means realizing some friendships weren't broken, they just belonged to a different season of your life."
+Why It Works: Nostalgic, heartfelt reflection that encourages viewers to tag friends or reflect in comments.
+Suggested Hook Pattern: "NOBODY WARNS YOU ABOUT THIS PART OF GROWING UP"
+Typical Viral Score: 89
+
+---
+
+Category: Interesting Fact & Storytelling
+Topic: Startup Comeback Story
+Transcript Example: "We had eleven dollars left in our company bank account on Friday, and by Monday morning one cold email changed our entire business."
+Why It Works: High-stakes storytelling with specific numbers creates tension that holds viewer retention until the end.
+Suggested Hook Pattern: "HOW ONE EMAIL SAVED EVERYTHING"
+Typical Viral Score: 91
